@@ -1,0 +1,19 @@
+# Compiled simulation binaries
+seq_sim
+pipe_sim
+*.out
+
+# Waveform dumps (can be regenerated)
+*.vcd
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+*.swp
+*~
+
+# Logs
+*.log
